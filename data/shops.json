@@ -1,0 +1,40 @@
+{
+  "shops": [
+    {
+      "name": "シールズベーカリー",
+      "area": "茅ヶ崎・松浪あたり",
+      "note": "Instagram / Facebookの公開情報ベース。毎週火・水休み、営業時間は8:00-18:00として入力。季節休業はSNS確認。",
+      "links": {
+        "Instagram": "https://www.instagram.com/sealsbakery/",
+        "Google Maps": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E8%8C%85%E3%83%B6%E5%B4%8E%E5%B8%82%E6%9D%BE%E6%B5%AA1-1-12"
+      },
+      "schedule": {
+        "sun": "08:00-18:00",
+        "mon": "08:00-18:00",
+        "tue": null,
+        "wed": null,
+        "thu": "08:00-18:00",
+        "fri": "08:00-18:00",
+        "sat": "08:00-18:00"
+      }
+    },
+    {
+      "name": "pain_de_k",
+      "area": "茅ヶ崎・若松町",
+      "note": "Instagramの営業時間 8:00-17:00 と、外部掲載の定休日 日・水 を合わせて入力。最新はInstagram確認が安全。",
+      "links": {
+        "Instagram": "https://www.instagram.com/pain_de_k/",
+        "Google Maps": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E8%8C%85%E3%83%B6%E5%B4%8E%E5%B8%82%E8%8B%A5%E6%9D%BE%E7%94%BA14-9"
+      },
+      "schedule": {
+        "sun": null,
+        "mon": "08:00-17:00",
+        "tue": "08:00-17:00",
+        "wed": null,
+        "thu": "08:00-17:00",
+        "fri": "08:00-17:00",
+        "sat": "08:00-17:00"
+      }
+    }
+  ]
+}

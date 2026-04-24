@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>近所のパン屋カレンダー</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <p class="eyebrow">Chigasaki Bakery Hours</p>
+        <h1>近所のパン屋カレンダー</h1>
+        <p class="lead">曜日ごとの営業を、ひと目で見れる小さな静的サイト。</p>
+      </header>
+
+      <section class="toolbar card">
+        <label>
+          表示する曜日
+          <select id="day-filter"></select>
+        </label>
+        <label class="checkbox">
+          <input type="checkbox" id="open-only" />
+          営業中だけ見る
+        </label>
+        <p class="note">データは <code>data/shops.json</code> を編集すれば更新できます。</p>
+      </section>
+
+      <section class="card">
+        <h2 id="day-title">今日の営業状況</h2>
+        <div id="summary" class="summary"></div>
+      </section>
+
+      <section>
+        <div id="shop-list" class="grid"></div>
+      </section>
+    </main>
+
+    <template id="shop-card-template">
+      <article class="shop card">
+        <div class="shop-header">
+          <div>
+            <h3 class="shop-name"></h3>
+            <p class="shop-area"></p>
+          </div>
+          <span class="status-badge"></span>
+        </div>
+        <p class="shop-hours"></p>
+        <p class="shop-note"></p>
+        <div class="shop-links"></div>
+        <details>
+          <summary>1週間を見る</summary>
+          <div class="weekly-hours"></div>
+        </details>
+      </article>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
