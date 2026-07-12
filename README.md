@@ -1,54 +1,51 @@
-# 近所のパン屋カレンダー
+# 美住町周辺のパン屋 営業日ガイド
 
-茅ヶ崎の近所のパン屋の営業日を、曜日ごとにまとめて見れる超シンプルな静的サイトです。
+茅ヶ崎市美住町を起点に、近隣のパン屋を曜日別の営業時間・特徴・公式リンクで探せる静的サイトです。
+
+公開URL: https://makikub.github.io/chigasaki-bakery-hours/
 
 ## 構成
-- `index.html` - 画面
-- `styles.css` - 見た目
-- `app.js` - 表示ロジック
-- `data/shops.json` - パン屋データ
 
-ビルド不要なので、GitHub Pages にそのまま置けます。
+- `index.html` — ページ構造と店舗カードのテンプレート
+- `styles.css` — レスポンシブ対応を含むビジュアル
+- `app.js` — 曜日選択、営業予定フィルター、季節営業・臨時休業の表示
+- `data/shops.json` — 店舗情報、情報源、週間営業データ
 
-## 更新方法
-1. `data/shops.json` の `shops` に店を追加
-2. `schedule` は `sun` ~ `sat` に営業時間を書く
-3. 休みは `null`
-4. 不定営業は `"irregular"`
+## ローカル確認
 
-例:
+`fetch()` でJSONを読むため、ファイルを直接開かずローカルサーバーを使用します。
+
+```sh
+python3 -m http.server 4173
+```
+
+その後、`http://127.0.0.1:4173/` を開きます。
+
+## 店舗データの更新
+
+通常の週間営業は `schedule`、期間限定の営業時間は `seasonalSchedules`、連続する臨時休業は `temporaryClosures` に記録します。
+
+休みは `null`、営業日が確定できない曜日は `"irregular"` です。情報を更新したら、店舗ごとの `verifiedAt` と `meta.updatedAt` も更新します。
 
 ```json
 {
-  "name": "○○ベーカリー",
-  "area": "茅ヶ崎駅南口",
-  "note": "売り切れ次第終了",
-  "links": {
-    "Instagram": "https://...",
-    "Google Maps": "https://..."
-  },
   "schedule": {
     "sun": null,
-    "mon": "09:00-17:00",
-    "tue": "09:00-17:00",
-    "wed": null,
-    "thu": "09:00-17:00",
-    "fri": "09:00-17:00",
-    "sat": "08:00-16:00"
-  }
+    "mon": "09:00–17:00",
+    "tue": "irregular"
+  },
+  "seasonalSchedules": [
+    {
+      "from": "2026-07-01",
+      "to": "2026-08-31",
+      "schedule": {
+        "mon": "09:00–12:00 / 15:00–18:00"
+      }
+    }
+  ]
 }
 ```
 
-## GitHub Pages で公開
-1. 新しい GitHub repo を作る
-2. このフォルダの中身を push
-3. GitHub の `Settings -> Pages`
-4. `Deploy from a branch`
-5. Branch は `main` / Folder は `/ (root)`
+## 公開
 
-これで公開できます。
-
-## さらに安く運用するなら
-- まずは手で `shops.json` を更新
-- 運用が固まったら Google Sheets 連携や CMS を考える
-- 最初から仕組みを重くしないのがおすすめ
+GitHub Pages は `main` ブランチのルートを公開元に設定済みです。`main` へpushすると自動で反映されます。

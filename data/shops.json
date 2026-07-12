@@ -1,39 +1,409 @@
 {
+  "meta": {
+    "updatedAt": "2026-07-12",
+    "area": "茅ヶ崎市美住町周辺",
+    "scope": "美住町を起点に、松浪・若松町・平和町・浜須賀・浜竹・菱沼海岸・東海岸北までを掲載"
+  },
   "shops": [
     {
-      "name": "シールズベーカリー",
-      "area": "茅ヶ崎・松浪あたり",
-      "note": "Instagram / Facebookの公開情報ベース。毎週火・水休み、営業時間は8:00-18:00として入力。季節休業はSNS確認。",
-      "links": {
-        "Instagram": "https://www.instagram.com/sealsbakery/",
-        "Google Maps": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E8%8C%85%E3%83%B6%E5%B4%8E%E5%B8%82%E6%9D%BE%E6%B5%AA1-1-12"
-      },
+      "id": "pain-de-k",
+      "order": 1,
+      "name": "Pain de K（パン ド ケイ）",
+      "routeHint": "若松町・ラチエン通り",
+      "address": "神奈川県茅ヶ崎市若松町14-9",
+      "description": "ラチエン通り沿いで朝8時から。ハード系、食事パン、サンドイッチまで並ぶ、早めの時間に立ち寄りたい一軒です。",
+      "features": ["8時オープン", "ハード系", "売り切れ注意"],
+      "notice": "定休日の公開情報に差があるため、水曜・祝日は特にInstagramで最新情報をご確認ください。",
+      "verifiedAt": "2026-07-12",
+      "sourceNote": "公式SNSと複数の公開店舗情報を照合",
+      "links": [
+        {
+          "label": "地図で見る",
+          "href": "https://www.google.com/maps/search/?api=1&query=%E8%8C%85%E3%83%B6%E5%B4%8E%E5%B8%82%E8%8B%A5%E6%9D%BE%E7%94%BA14-9",
+          "kind": "map"
+        },
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com/pain_de_k/",
+          "kind": "official"
+        },
+        {
+          "label": "店舗情報",
+          "href": "https://www.shonan-sh.jp/shops/pain_de_k/",
+          "kind": "source"
+        }
+      ],
       "schedule": {
-        "sun": "08:00-18:00",
-        "mon": "08:00-18:00",
-        "tue": null,
-        "wed": null,
-        "thu": "08:00-18:00",
-        "fri": "08:00-18:00",
-        "sat": "08:00-18:00"
+        "sun": null,
+        "mon": "08:00–18:00",
+        "tue": "08:00–18:00",
+        "wed": "irregular",
+        "thu": "08:00–18:00",
+        "fri": "08:00–18:00",
+        "sat": "08:00–18:00"
       }
     },
     {
-      "name": "pain_de_k",
-      "area": "茅ヶ崎・若松町",
-      "note": "Instagramの営業時間 8:00-17:00 と、外部掲載の定休日 日・水 を合わせて入力。最新はInstagram確認が安全。",
-      "links": {
-        "Instagram": "https://www.instagram.com/pain_de_k/",
-        "Google Maps": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E8%8C%85%E3%83%B6%E5%B4%8E%E5%B8%82%E8%8B%A5%E6%9D%BE%E7%94%BA14-9"
+      "id": "panya-rian",
+      "order": 2,
+      "name": "Panya Rian（ぱんや りあん）",
+      "routeHint": "平和町・鉄砲道方面",
+      "address": "神奈川県茅ヶ崎市平和町1-23",
+      "description": "2025年に平和町で開店。国産小麦と無添加にこだわった、ふわもち食感の食パンややさしい味の菓子パンが中心です。",
+      "features": ["国産小麦", "無添加", "ふわもち食パン"],
+      "notice": "7月・8月は暑さ対策の二部営業（9:00–12:00／15:00–18:00）です。",
+      "verifiedAt": "2026-07-12",
+      "sourceNote": "公式サイト・Instagram・最新店舗情報を確認",
+      "links": [
+        {
+          "label": "地図で見る",
+          "href": "https://www.google.com/maps/search/?api=1&query=%E8%8C%85%E3%83%B6%E5%B4%8E%E5%B8%82%E5%B9%B3%E5%92%8C%E7%94%BA1-23",
+          "kind": "map"
+        },
+        {
+          "label": "公式サイト",
+          "href": "https://panya-rian.square.site/",
+          "kind": "official"
+        },
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com/punpun_panya_rian/",
+          "kind": "official"
+        }
+      ],
+      "schedule": {
+        "sun": "09:00–17:00",
+        "mon": "09:00–17:00",
+        "tue": "09:00–17:00",
+        "wed": null,
+        "thu": null,
+        "fri": null,
+        "sat": "09:00–17:00"
       },
+      "seasonalSchedules": [
+        {
+          "from": "2026-07-01",
+          "to": "2026-08-31",
+          "schedule": {
+            "sun": "09:00–12:00 / 15:00–18:00",
+            "mon": "09:00–12:00 / 15:00–18:00",
+            "tue": "09:00–12:00 / 15:00–18:00",
+            "wed": null,
+            "thu": null,
+            "fri": null,
+            "sat": "09:00–12:00 / 15:00–18:00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "seals-bakery",
+      "order": 3,
+      "name": "SEALS BAKERY",
+      "routeHint": "松浪・桜道方面",
+      "address": "神奈川県茅ヶ崎市松浪1-1-12",
+      "description": "松浪の住宅街で朝8時から開くベーカリー。食事パンから甘いパンまで、普段使いしやすいラインナップです。",
+      "features": ["8時オープン", "食事パン", "駐車場あり"],
+      "notice": "水曜・木曜の営業情報に差があります。来店前に公式Instagramの当日案内をご確認ください。",
+      "verifiedAt": "2026-07-12",
+      "sourceNote": "公式SNSと2026年の地域記事を照合",
+      "links": [
+        {
+          "label": "地図で見る",
+          "href": "https://www.google.com/maps/search/?api=1&query=%E8%8C%85%E3%83%B6%E5%B4%8E%E5%B8%82%E6%9D%BE%E6%B5%AA1-1-12",
+          "kind": "map"
+        },
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com/sealsbakery/",
+          "kind": "official"
+        },
+        {
+          "label": "営業情報",
+          "href": "https://local-time.jp/seals-bakery-tsujido-chigasaki/",
+          "kind": "source"
+        }
+      ],
+      "schedule": {
+        "sun": "08:00–18:00",
+        "mon": "08:00–18:00",
+        "tue": null,
+        "wed": "irregular",
+        "thu": "irregular",
+        "fri": "08:00–18:00",
+        "sat": "08:00–18:00"
+      }
+    },
+    {
+      "id": "le-ciel-bleu",
+      "order": 4,
+      "name": "欧風ベーカリー Le ciel bleu",
+      "routeHint": "浜須賀・鉄砲道方面",
+      "address": "神奈川県茅ヶ崎市浜須賀2-8",
+      "description": "昔ながらの製法で約60種類を焼く街のパン屋。自家製天然酵母のフランスパンから食パン、調理パンまで揃います。",
+      "features": ["自家製天然酵母", "約60種類", "配達あり"],
+      "notice": "店舗は日曜休みですが、日曜にうみかぜテラスなどで出張販売する場合があります。",
+      "verifiedAt": "2026-07-12",
+      "sourceNote": "公開店舗情報と出張販売案内を確認",
+      "links": [
+        {
+          "label": "地図で見る",
+          "href": "https://www.google.com/maps/search/?api=1&query=%E8%8C%85%E3%83%B6%E5%B4%8E%E5%B8%82%E6%B5%9C%E9%A0%88%E8%B3%802-8",
+          "kind": "map"
+        },
+        {
+          "label": "店舗情報",
+          "href": "https://www.shonan-sh.jp/shops/lecielbleu/",
+          "kind": "official"
+        },
+        {
+          "label": "出店案内",
+          "href": "https://umikaze-terrace.jp/2025/06/21/notice/1397/",
+          "kind": "source"
+        }
+      ],
       "schedule": {
         "sun": null,
-        "mon": "08:00-17:00",
-        "tue": "08:00-17:00",
+        "mon": null,
+        "tue": "09:00–17:00",
+        "wed": "09:00–17:00",
+        "thu": "09:00–17:00",
+        "fri": "09:00–17:00",
+        "sat": "09:00–17:00"
+      }
+    },
+    {
+      "id": "fluffy",
+      "order": 5,
+      "name": "食パン工房 fluffy",
+      "routeHint": "浜竹・辻堂西口方面",
+      "address": "神奈川県茅ヶ崎市浜竹2-1-5",
+      "description": "すべてのパンに天然酵母を使い、マーガリンとショートニングは不使用。定番食パンと季節の変わり種を楽しめます。",
+      "features": ["天然酵母", "食パン専門", "19時まで"],
+      "notice": "売り切れ次第終了し、臨時休業となる場合があります。公式サイトの案内もご確認ください。",
+      "verifiedAt": "2026-07-12",
+      "sourceNote": "公式サイトの店舗情報を確認",
+      "links": [
+        {
+          "label": "地図で見る",
+          "href": "https://www.google.com/maps/search/?api=1&query=%E8%8C%85%E3%83%B6%E5%B4%8E%E5%B8%82%E6%B5%9C%E7%AB%B92-1-5",
+          "kind": "map"
+        },
+        {
+          "label": "公式サイト",
+          "href": "https://www.shounan-fluffy.jp/",
+          "kind": "official"
+        },
+        {
+          "label": "店舗情報",
+          "href": "https://www.shounan-fluffy.jp/%E5%BA%97%E8%88%97%E6%83%85%E5%A0%B1/",
+          "kind": "source"
+        }
+      ],
+      "schedule": {
+        "sun": "10:00–19:00",
+        "mon": null,
+        "tue": null,
+        "wed": "10:00–19:00",
+        "thu": "10:00–19:00",
+        "fri": "10:00–19:00",
+        "sat": "10:00–19:00"
+      }
+    },
+    {
+      "id": "nishimura-pan",
+      "order": 6,
+      "name": "西村式パン製作所",
+      "routeHint": "浜竹・辻堂方面",
+      "address": "神奈川県茅ヶ崎市浜竹2-8-1 クレスト辻堂1階",
+      "description": "飲食店「楽」の昼間を使い、火・木・土だけ開く小さなパン屋。バゲット、カンパーニュ、シフォン食パンなどが並びます。",
+      "features": ["週3日営業", "ハード系", "取り置き可"],
+      "notice": "営業は火・木・土の12時から16時まで。確実に買いたいパンは電話で取り置きできます。",
+      "verifiedAt": "2026-07-12",
+      "sourceNote": "店舗公式ページを確認",
+      "links": [
+        {
+          "label": "地図で見る",
+          "href": "https://www.google.com/maps/search/?api=1&query=%E8%8C%85%E3%83%B6%E5%B4%8E%E5%B8%82%E6%B5%9C%E7%AB%B92-8-1",
+          "kind": "map"
+        },
+        {
+          "label": "公式ページ",
+          "href": "https://raku-tsujido.com/content4.html",
+          "kind": "official"
+        },
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com/raku_nishimura_pan/",
+          "kind": "official"
+        }
+      ],
+      "schedule": {
+        "sun": null,
+        "mon": null,
+        "tue": "12:00–16:00",
         "wed": null,
-        "thu": "08:00-17:00",
-        "fri": "08:00-17:00",
-        "sat": "08:00-17:00"
+        "thu": "12:00–16:00",
+        "fri": null,
+        "sat": "12:00–16:00"
+      }
+    },
+    {
+      "id": "backerei-takayama",
+      "order": 7,
+      "name": "ベッカライ タカヤマ",
+      "routeHint": "浜竹・海側方面",
+      "address": "神奈川県茅ヶ崎市浜竹4-7-55",
+      "description": "ドイツパン、フランスパン、デニッシュ、サンドイッチまで幅広い本格派。夜20時まで開いているのも頼もしい店です。",
+      "features": ["ドイツパン", "デニッシュ", "20時まで"],
+      "verifiedAt": "2026-07-12",
+      "sourceNote": "公式サイトのアクセス・営業時間を確認",
+      "links": [
+        {
+          "label": "地図で見る",
+          "href": "https://www.google.com/maps/search/?api=1&query=%E8%8C%85%E3%83%B6%E5%B4%8E%E5%B8%82%E6%B5%9C%E7%AB%B94-7-55",
+          "kind": "map"
+        },
+        {
+          "label": "公式サイト",
+          "href": "https://backerei-takayama.com/",
+          "kind": "official"
+        },
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com/backerei_takayama/",
+          "kind": "official"
+        }
+      ],
+      "schedule": {
+        "sun": "09:00–20:00",
+        "mon": null,
+        "tue": null,
+        "wed": "09:00–20:00",
+        "thu": "09:00–20:00",
+        "fri": "09:00–20:00",
+        "sat": "09:00–20:00"
+      }
+    },
+    {
+      "id": "chigasaki-bakery",
+      "order": 8,
+      "name": "茅ヶ崎ベーカリー",
+      "routeHint": "東海岸北・ラチエン通り方面",
+      "address": "神奈川県茅ヶ崎市東海岸北5-15-8",
+      "description": "社会福祉法人が運営する地域のベーカリー。食パン、ソフトフランス、惣菜パン、コッペサンドを平日の店頭で販売します。",
+      "features": ["平日営業", "惣菜パン", "コッペサンド"],
+      "notice": "店頭販売は月曜から金曜の11時〜15時です。行事などによる変更は公式情報をご確認ください。",
+      "verifiedAt": "2026-07-12",
+      "sourceNote": "運営法人の公式ページ・店舗案内PDFを確認",
+      "links": [
+        {
+          "label": "地図で見る",
+          "href": "https://www.google.com/maps/search/?api=1&query=%E8%8C%85%E3%83%B6%E5%B4%8E%E5%B8%82%E6%9D%B1%E6%B5%B7%E5%B2%B8%E5%8C%975-15-8",
+          "kind": "map"
+        },
+        {
+          "label": "公式ページ",
+          "href": "https://www.syonokai.jp/sisetu/chigasaki-bakery.html",
+          "kind": "official"
+        },
+        {
+          "label": "店舗案内PDF",
+          "href": "https://www.syonokai.jp/global-data/2025050817382192.pdf",
+          "kind": "source"
+        }
+      ],
+      "schedule": {
+        "sun": null,
+        "mon": "11:00–15:00",
+        "tue": "11:00–15:00",
+        "wed": "11:00–15:00",
+        "thu": "11:00–15:00",
+        "fri": "11:00–15:00",
+        "sat": null
+      }
+    },
+    {
+      "id": "pancafe-niko",
+      "order": 9,
+      "name": "パンカフェ・ニコ",
+      "routeHint": "菱沼海岸・ラチエン通り",
+      "address": "神奈川県茅ヶ崎市菱沼海岸2-5",
+      "description": "築50年の古民家で、自家製酵母のパンと飲み物を楽しめる週末の店。庭を眺めながら、朝7時からゆっくり過ごせます。",
+      "features": ["自家製酵母", "古民家カフェ", "7時オープン"],
+      "notice": "2026年は7月19日まで営業し、8月は全休。9月4日（金）から再開予定です。",
+      "verifiedAt": "2026-07-12",
+      "sourceNote": "公式サイトの2026年夏季スケジュールを確認",
+      "links": [
+        {
+          "label": "地図で見る",
+          "href": "https://www.google.com/maps/search/?api=1&query=%E8%8C%85%E3%83%B6%E5%B4%8E%E5%B8%82%E8%8F%B1%E6%B2%BC%E6%B5%B7%E5%B2%B82-5",
+          "kind": "map"
+        },
+        {
+          "label": "公式サイト",
+          "href": "https://pancafeniko.com/",
+          "kind": "official"
+        },
+        {
+          "label": "夏季予定",
+          "href": "https://pancafeniko.com/20260623-2/",
+          "kind": "source"
+        }
+      ],
+      "schedule": {
+        "sun": "07:00–15:00",
+        "mon": null,
+        "tue": null,
+        "wed": null,
+        "thu": null,
+        "fri": "07:00–14:00",
+        "sat": "07:00–14:00"
+      },
+      "temporaryClosures": [
+        {
+          "from": "2026-07-20",
+          "to": "2026-09-03",
+          "label": "夏季休業中です（9月4日再開予定）"
+        }
+      ]
+    },
+    {
+      "id": "timber-rye",
+      "order": 10,
+      "name": "Timber Rye",
+      "routeHint": "東海岸北・茅ヶ崎駅方面",
+      "address": "神奈川県茅ヶ崎市東海岸北3-10-27",
+      "description": "茅ヶ崎のツツジから生まれた花酵母を使う山食パンが看板。古民家風の店内には2階のイートインもあります。",
+      "features": ["花酵母", "山食パン", "イートイン"],
+      "notice": "木曜に加えて第4水曜も休みと案内されています。水曜は来店前に最新情報をご確認ください。",
+      "verifiedAt": "2026-07-12",
+      "sourceNote": "公式SNSと公開店舗情報を照合",
+      "links": [
+        {
+          "label": "地図で見る",
+          "href": "https://www.google.com/maps/search/?api=1&query=%E8%8C%85%E3%83%B6%E5%B4%8E%E5%B8%82%E6%9D%B1%E6%B5%B7%E5%B2%B8%E5%8C%973-10-27",
+          "kind": "map"
+        },
+        {
+          "label": "公式Facebook",
+          "href": "https://www.facebook.com/timberrye",
+          "kind": "official"
+        },
+        {
+          "label": "店舗情報",
+          "href": "https://www.bakeryinnovation-lab.com/",
+          "kind": "source"
+        }
+      ],
+      "schedule": {
+        "sun": "09:00–18:00",
+        "mon": "09:00–18:00",
+        "tue": "09:00–18:00",
+        "wed": "irregular",
+        "thu": null,
+        "fri": "09:00–18:00",
+        "sat": "09:00–18:00"
       }
     }
   ]

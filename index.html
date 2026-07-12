@@ -3,58 +3,197 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>近所のパン屋カレンダー</title>
+    <meta
+      name="description"
+      content="茅ヶ崎市美住町から立ち寄りやすいパン屋を、曜日別の営業時間と店ごとの特徴で探せるローカルガイドです。"
+    />
+    <meta name="theme-color" content="#f4ead9" />
+    <meta property="og:title" content="美住町周辺のパン屋 営業日ガイド｜茅ヶ崎" />
+    <meta
+      property="og:description"
+      content="美住町から歩いて、自転車で。近所のパン屋の営業日と特徴をひとまとめに。"
+    />
+    <meta property="og:type" content="website" />
+    <title>美住町周辺のパン屋 営業日ガイド｜茅ヶ崎</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <main class="container">
+    <a class="skip-link" href="#main-content">本文へ移動</a>
+
+    <div class="top-ribbon" aria-hidden="true">
+      <div class="top-ribbon__track">
+        <span>MISUMI-CHO BAKERY GUIDE</span>
+        <span>FRESH BREAD, GOOD MORNING</span>
+        <span>CHIGASAKI, SHONAN</span>
+      </div>
+    </div>
+
+    <main id="main-content" class="page-shell">
       <header class="hero">
-        <p class="eyebrow">Chigasaki Bakery Hours</p>
-        <h1>近所のパン屋カレンダー</h1>
-        <p class="lead">曜日ごとの営業を、ひと目で見れる小さな静的サイト。</p>
+        <div class="hero__copy">
+          <p class="eyebrow"><span></span> Chigasaki neighborhood guide</p>
+          <h1><span>美住町から、</span><br />今日行ける<br />パン屋さん。</h1>
+          <p class="hero__lead">
+            歩いて、自転車で。朝ごはんにも、午後のおやつにも。近所でパンを買いたい日に使える、小さな営業日ガイドです。
+          </p>
+
+          <dl class="hero__stats" aria-label="ガイドの概要">
+            <div>
+              <dt>掲載</dt>
+              <dd><strong id="shop-count">—</strong><span>軒</span></dd>
+            </div>
+            <div>
+              <dt>エリア</dt>
+              <dd><strong>美住町</strong><span>周辺</span></dd>
+            </div>
+            <div>
+              <dt>情報確認</dt>
+              <dd><strong id="updated-at">—</strong></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero__art" aria-hidden="true">
+          <svg viewBox="0 0 440 440" role="img">
+            <defs>
+              <pattern id="awning" width="64" height="64" patternUnits="userSpaceOnUse">
+                <rect width="32" height="64" fill="#a74328" />
+                <rect x="32" width="32" height="64" fill="#f7ead4" />
+              </pattern>
+            </defs>
+            <path class="hero__arch" d="M70 388V184C70 91 137 36 220 36s150 55 150 148v204" />
+            <path class="hero__awning-shadow" d="M84 174h272v51H84z" />
+            <path class="hero__awning" d="M78 162h284l-13 56H91z" fill="url(#awning)" />
+            <path class="hero__shelf" d="M109 342h222" />
+            <path class="hero__loaf" d="M126 324c-6-15-7-33 0-48 8-18 29-28 47-30 29-4 67 7 80 37 6 14 4 29-2 41H126Z" />
+            <path class="hero__score" d="M159 255c-5 10-5 19 0 28M190 249c-6 12-6 23 0 34M222 255c-5 10-5 19 0 28" />
+            <path class="hero__baguette" d="M260 319c-3-20 0-56 12-78 12-21 34-34 43-28 10 6 6 32-6 53-12 22-34 45-49 53Z" />
+            <path class="hero__score" d="m280 245 17 10M272 268l17 10M267 291l14 9" />
+            <circle class="hero__sun" cx="220" cy="112" r="23" />
+            <path class="hero__ray" d="M220 72V58M220 166v-14M180 112h-14M274 112h-14M192 84l-10-10M258 150l-10-10M248 84l10-10M182 150l10-10" />
+          </svg>
+          <div class="hero__stamp">
+            <span>Bakery guide</span>
+            <strong>CHIGASAKI</strong>
+            <small>35°N / SHONAN</small>
+          </div>
+        </div>
       </header>
 
-      <section class="toolbar card">
-        <label>
-          表示する曜日
-          <select id="day-filter"></select>
-        </label>
-        <label class="checkbox">
-          <input type="checkbox" id="open-only" />
-          営業中だけ見る
-        </label>
-        <p class="note">データは <code>data/shops.json</code> を編集すれば更新できます。</p>
+      <section class="guide-intro" aria-labelledby="guide-intro-title">
+        <p class="section-kicker">A good loaf is never far away</p>
+        <div>
+          <h2 id="guide-intro-title">美住町を起点に、<br />近所のパン屋をひと巡り。</h2>
+          <p>
+            若松町や松浪の身近な店から、平和町・浜須賀・浜竹・菱沼海岸・東海岸北の個性派まで。毎日の食パン、ハード系、天然酵母、週3日だけの店など、行き先を選ぶヒントもまとめました。
+          </p>
+        </div>
       </section>
 
-      <section class="card">
-        <h2 id="day-title">今日の営業状況</h2>
-        <div id="summary" class="summary"></div>
+      <section class="planner" aria-labelledby="planner-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Plan your bakery walk</p>
+            <h2 id="planner-title">曜日から探す</h2>
+          </div>
+          <p>休業日や営業時間は変わることがあります。お出かけ前に各店の公式情報もご確認ください。</p>
+        </div>
+
+        <div class="filter-panel">
+          <fieldset>
+            <legend>表示する曜日</legend>
+            <div id="day-filter" class="day-tabs"></div>
+          </fieldset>
+
+          <label class="filter-toggle" for="open-only">
+            <span>
+              <strong>休みの店を隠す</strong>
+              <small>営業予定と要確認の店だけ表示</small>
+            </span>
+            <span class="switch">
+              <input type="checkbox" id="open-only" />
+              <span class="switch__track"><span class="switch__thumb"></span></span>
+            </span>
+          </label>
+        </div>
+
+        <div class="result-heading">
+          <div>
+            <p class="section-kicker">Today’s bread run</p>
+            <h2 id="day-title">今日のパン屋</h2>
+          </div>
+          <div id="summary" class="summary" aria-live="polite"></div>
+        </div>
+
+        <div id="shop-list" class="shop-grid" aria-busy="true">
+          <div class="loading-card">
+            <span class="loading-card__mark"></span>
+            <p>パン屋情報を読み込んでいます</p>
+          </div>
+        </div>
       </section>
 
-      <section>
-        <div id="shop-list" class="grid"></div>
-      </section>
+      <aside class="information-note" aria-labelledby="information-note-title">
+        <div class="information-note__icon" aria-hidden="true">
+          <svg viewBox="0 0 72 72">
+            <path d="M14 57h44M20 51c-3-9-2-20 5-27 10-11 31-6 31 12 0 6-2 11-5 15H20Z" />
+            <path d="M31 22c-3 7-3 13 0 18M42 21c-3 7-3 13 0 18" />
+          </svg>
+        </div>
+        <div>
+          <p class="section-kicker">Before you go</p>
+          <h2 id="information-note-title">売り切れと臨時休業にご注意を。</h2>
+          <p>
+            掲載内容は公式サイト・公式SNS・公開されている店舗情報をもとに確認しています。祝日営業、季節休業、売り切れによる早仕舞いは各店のリンク先が最新です。
+          </p>
+        </div>
+      </aside>
+
+      <footer class="site-footer">
+        <div class="site-footer__brand">
+          <span class="site-footer__mark" aria-hidden="true">B</span>
+          <div>
+            <strong>美住町のパン屋ガイド</strong>
+            <small>Chigasaki bakery hours</small>
+          </div>
+        </div>
+        <p>焼きたての時間に、よい一日を。</p>
+      </footer>
     </main>
 
     <template id="shop-card-template">
-      <article class="shop card">
-        <div class="shop-header">
-          <div>
-            <h3 class="shop-name"></h3>
-            <p class="shop-area"></p>
-          </div>
+      <article class="shop-card">
+        <div class="shop-card__topline">
+          <span class="shop-number"></span>
           <span class="status-badge"></span>
         </div>
+        <p class="shop-route"></p>
+        <h3 class="shop-name"></h3>
         <p class="shop-hours"></p>
-        <p class="shop-note"></p>
+        <p class="shop-description"></p>
+        <ul class="shop-features" aria-label="店の特徴"></ul>
+        <p class="shop-notice" hidden></p>
+        <dl class="shop-meta">
+          <div>
+            <dt>住所</dt>
+            <dd class="shop-address"></dd>
+          </div>
+          <div>
+            <dt>情報</dt>
+            <dd class="shop-source"></dd>
+          </div>
+        </dl>
         <div class="shop-links"></div>
-        <details>
-          <summary>1週間を見る</summary>
+        <details class="weekly-details">
+          <summary>1週間の営業時間 <span aria-hidden="true"></span></summary>
           <div class="weekly-hours"></div>
         </details>
       </article>
     </template>
 
+    <noscript>
+      <p class="noscript-note">このページの曜日絞り込みにはJavaScriptが必要です。</p>
+    </noscript>
     <script src="app.js"></script>
   </body>
 </html>
